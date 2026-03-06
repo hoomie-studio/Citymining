@@ -1,0 +1,166 @@
+/* 載入字體 */
+@font-face {
+  font-family: 'NotoSerifTC-VF';
+  src: url('./font/NotoSerifTC-VF.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'msjhl';
+  src: url('./font/msjhl.ttf') format('truetype');
+}
+
+/* 全域設定 */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-weight: bold;
+}
+
+h1,h2,h3,h4{
+  font-family: "NotoSerifTC-VF", sans-serif !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FCEDEA;
+  margin-bottom: 1.5rem; /* 新增此行以增加標題與內文的間隙 */
+}
+
+p {
+  color: #FFFFFF !important;
+  font-weight: normal; /* 確保內文不加粗 */
+  font-family: "msjhl", sans-serif !important;
+  text-indent: 2em; /* 段落縮排 */
+  line-height: 1.8;
+}
+
+/* 移除卡片或面板的背景色，使其透明 */
+.card {
+  background-color: transparent !important;
+  border: none !important;
+  color: #e0e0e0;
+}
+
+.even {
+  height: 300px !important;
+  overflow-y: auto;
+  box-sizing: border-box;
+  width: 20% !important;
+}
+
+code {
+  font-family: "NotoSerifTC-VF", sans-serif !important; /* 設定字體 */
+  background-color: transparent !important; /* 深色背景 */
+  color: #fff3bf!important; /* 設定顏色 */
+  font-weight: bold !important; /* 內文字體不加粗 */
+  font-size: 0.9rem !important; /* 調整字體大小 */
+}
+
+.highlight-pink {
+  background-color: #F8B9C4;
+  font-family: "NotoSerifTC-VF", sans-serif !important; /* 設定字體 */
+  color: #000000;
+  font-size: 1rem !important; /* 調整字體大小 */
+  padding: 2px 4px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  text-align: center;
+  text-indent: 2em; /* 新增此行，確保高亮段落也能縮排 */
+}
+
+.highlight-conclusion {
+  background-color: #F8B9C4;
+  color: #000000;
+  padding: 2px 4px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  font-weight: normal;
+  text-align: center;
+  font-size: 2em;
+}
+
+.highlight-best {
+  background-color: #ffffa1;
+  color: #000000;
+  padding: 2px 4px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  font-weight: normal;
+  text-align: center;
+}
+
+.highlight-worst {
+  background-color: #e0e0e0;
+  color: #000000;
+  padding: 2px 4px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  font-weight: normal;
+  text-align: center;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  color: #F8B9C4;
+  text-decoration: underline;
+}
+
+a.reference-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-family: msjhl;
+}
+
+.navbar {
+  background-color: #0F0F0F;
+  border-bottom: 2px solid #0F0F0F;
+  opacity: 0.8;
+}
+
+.navbar-brand, .navbar a {
+  color: #F2BAC9 !important;
+}
+.navbar-brand:hover, .navbar a:hover {
+  color: #A68B5B !important;
+}
+
+/* 設定每個專案區塊的樣式 */
+.talk-item {
+  background-color: #292e3b;
+  border-left: 5px solid var(--quarto-link-color);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 懸停時的效果 */
+.talk-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* 確保圖片填滿容器且比例不變 */
+.talk-item img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* 設定整個頁面內容區塊的文字顏色 */
+.quarto-page-content {
+  color: #ffffff !important;
+}
+
+/* 設定頁面主標題的樣式 */
+.quarto-title-block h1 {
+  font-weight: bold;
+}
+.no-indent {
+  text-indent: 0 !important;
+  max-width: 820px; /* 新增：限制段落最大寬度以縮短每行文字數量 */
+   margin: 0 auto; /* 新增：將段落置中 */
+}
+

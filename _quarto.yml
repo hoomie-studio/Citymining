@@ -1,21 +1,41 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "Brandsite"
+  title: "Hoomie studio"
   navbar:
+    backgroundcolor: '#F7EEDD'
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: Home 主頁
+      - exp.qmd
+      - project.qmd
+      - 展覽館.qmd
+      - text: "maps"
+        href: maps.qmd
+      - text: "Navigation 3D"
+        href: 3Dmap導航版.html
+    right:
+      - icon: github
+        href: https://github.com/hoomie-studio
+      - icon: envelope
+        href: mailto:您的電子郵件
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
-
-editor: visual
+      light: sketchy
+    css: dark-mode.css
+    toc: True
+    monofont: courier new
+    editor: visual
+    max-width: 1500px
+language:
+  languages: [zh, en] 
+  default: zh             
+  zh:
+    label: "中文"
+  en:
+    label: "English"
 
